@@ -442,10 +442,7 @@ aplicación utilice SVG como alternativa.
 -   WebSocket y MJPEG
 
 ## Licencia
-
-No se especificó una licencia en el código compartido. Antes de publicar
-el repositorio, agrega un archivo `LICENSE` con la licencia que hayas
-elegido y actualiza esta sección.
+Este proyecto es de código abierto y está disponible bajo la licencia MIT. Puedes usarlo, modificarlo y distribuirlo libremente.
 
 ------------------------------------------------------------------------
 
